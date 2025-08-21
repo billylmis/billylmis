@@ -1,8 +1,9 @@
 <div align="center"> ‎‎‎ ‎<a href="https://woodsboromassacre.straw.page"> strawpg </a>   ‎ ‎‎‎ ‎‎ ‎‎  ‎ ‎‎‎ ‎‎ ‎‎     ‎ ‎‎‎‎ ‎‎‎ ‎‎ ‎‎ ‎‎    ‎ ‎‎‎‎‎  ‎‎ ‎‎‎ ‎‎  ‎‎   ‎ ‎‎‎‎‎  ‎‎  ‎ ‎‎‎‎‎  ‎‎ ‎‎ ‎‎‎ ‎‎ ‎‎   ‎ 
- </div> 
+ </div>  billy fictkin - usually super quiet!
 
 
-<p align="center"> <img src="https://i.pinimg.com/1200x/1c/6c/59/1c6c59b8f198ee69074d3e47d18e7711.jpg" width=300> </p>
+<p align="center"> <img src="https://media.discordapp.net/attachments/1147647753351077960/1407456715481419826/Sans_titre_247_20250819220034.png?ex=68a825f6&is=68a6d476&hm=ccf3df8238a74cc9bf2755e87cac24a8cbd2ad5e6a8a2bb27da14b4648815ccb&=&format=webp&quality=lossless&width=800&height=800"> </p>
 <p align="center"> 
  
-<p align="center">c+h friendly . mostly scream
+<p align="center">c+h friendly . mostly w my friends or alone, w2i
+<p align="center">i have social anxiety and i'm A LOSER. Also have MMD
