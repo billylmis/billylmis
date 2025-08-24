@@ -1,5 +1,6 @@
 <div align="center"> ‎‎‎ ‎<a href="https://woodsboromassacre.straw.page"> strawpg </a>   ‎ ‎‎‎ ‎‎ ‎‎  ‎ ‎‎‎ ‎‎ ‎‎     ‎ ‎‎‎‎ ‎‎‎ ‎‎ ‎‎ ‎‎    ‎ ‎‎‎‎‎  ‎‎ ‎‎‎ ‎‎  ‎‎   ‎ ‎‎‎‎‎  ‎‎  ‎ ‎‎‎‎‎  ‎‎ ‎‎ ‎‎‎ ‎‎ ‎‎   ‎ 
- </div>  
+ <div align="center"> ‎‎‎ ‎<a  href="https://x.com/angeliccmuse"> twitter </a> 
+ <div align="center"> ‎‎‎ ‎<a  href=https://billylmis.atabook.org/" ata </a>
 <div align="center">billy 𝐟𝐢𝐜𝐭𝐤𝐢𝐧 - usually 𝒔𝒖𝒑𝒆𝒓 quiet.
 
 
