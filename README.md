@@ -9,3 +9,5 @@
 <p align="center">c+h friendly . mostly w my friends or alone, W2I.
 <p align="center">i have social anxiety and i'm A LOSER. Also have 𝗠𝗗𝗗
 <p align="center">𝐖𝐞 𝐚𝐥𝐥 𝐠𝐨 𝐚 𝐥𝐢𝐭𝐭𝐥𝐞 𝐦𝐚𝐝 𝐬𝐨𝐦𝐞𝐭𝐢𝐦𝐞𝐬.
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=i3h0p3xl6r0945tuu4c3zo2ak&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=c8515d)](https://github.com/kittinan/spotify-github-profile)
